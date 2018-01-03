@@ -12,6 +12,13 @@ Warnings:
 Info:
 * Unused but defined variables
 
-Investigate:
+Game errors to investigate:
 * Component template key used multiple times: SMALL_ARMOR_2
 * component SMALL_ARMOR_2 has no icon. file common/component_templates/ex_utilities_hull_reinforcement.txt
+
+Blue sky ideas:
+* Test docs
+1. Parse all triggers 
+2. Create an event which contains each scope
+3. In each scope test every trigger that claims to support that scope
+4. Run game and check they're not lying
