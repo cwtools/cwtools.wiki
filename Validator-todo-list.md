@@ -11,3 +11,7 @@ Warnings:
 
 Info:
 * Unused but defined variables
+
+Investigate:
+* Component template key used multiple times: SMALL_ARMOR_2
+* component SMALL_ARMOR_2 has no icon. file common/component_templates/ex_utilities_hull_reinforcement.txt
