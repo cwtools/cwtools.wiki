@@ -4,10 +4,12 @@ Errors:
 * Events: Scopes used in wrong scope
 * Events: Triggers used in wrong scope
 * Events: Effects used in wrong scope
+* Events: event_target is not defined but is used in effect/trigger
 
 Warnings:
 * Events: (title, desc, picture, location, show_sound, diplomatic, picture_event_data) + hide_window
 * Localisation: Key used but not defined (how do you know it's a key?)
+* Effects/Triggers: The same named event_target is used in two places
 
 Info:
 * Unused but defined variables
