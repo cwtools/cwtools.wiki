@@ -25,3 +25,4 @@ Blue sky ideas:
 3. In each scope test every trigger that claims to support that scope
 4. Run game and check they're not lying
 * Add better effect/trigger scope calculation for *recursive* effects/triggers
+* Generate list of all scopes used in each scope (to update wiki)
