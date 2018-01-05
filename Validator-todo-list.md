@@ -10,6 +10,7 @@ Warnings:
 * Events: (title, desc, picture, location, show_sound, diplomatic, picture_event_data) + hide_window
 * Localisation: Key used but not defined (how do you know it's a key?)
 * Effects/Triggers: The same named event_target is used in two places
+* Event: is_triggered_only = yes and never called
 
 Info:
 * Unused but defined variables
