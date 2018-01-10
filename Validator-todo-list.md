@@ -5,6 +5,7 @@ Errors:
 * Events: Triggers used in wrong scope
 * Events: Effects used in wrong scope
 * Events: event_target is not defined but is used in effect/trigger
+* Parser: find multiple errors in same file
 
 Warnings:
 * Events: (title, desc, picture, location, show_sound, diplomatic, picture_event_data) + hide_window
