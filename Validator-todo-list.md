@@ -23,6 +23,9 @@ Game errors to investigate:
 * Component template key used multiple times: SMALL_ARMOR_2
 * component SMALL_ARMOR_2 has no icon. file common/component_templates/ex_utilities_hull_reinforcement.txt
 
+Extension:
+* Show warning if no mod files are found
+
 Blue sky ideas:
 * Test docs
 1. Parse all triggers 
