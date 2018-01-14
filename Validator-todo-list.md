@@ -12,6 +12,7 @@ Warnings:
 * Localisation: Key used but not defined (how do you know it's a key?)
 * Effects/Triggers: The same named event_target is used in two places
 * Event: is_triggered_only = yes and never called
+* Event: Dead code detection, events that are never called
 
 Info:
 * Unused but defined variables
