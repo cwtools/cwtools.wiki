@@ -10,6 +10,7 @@ Errors:
 Warnings:
 * Events: (title, desc, picture, location, show_sound, diplomatic, picture_event_data) + hide_window
 * Localisation: Key used but not defined (how do you know it's a key?)
+* Localisation: Custom localisations (e.g. mandarin)
 * Effects/Triggers: The same named event_target is used in two places
 * Event: is_triggered_only = yes and never called
 * Event: Dead code detection, events that are never called
@@ -35,3 +36,4 @@ Blue sky ideas:
 4. Run game and check they're not lying
 * Add better effect/trigger scope calculation for *recursive* effects/triggers
 * Generate list of all scopes used in each scope (to update wiki)
+* Deal with file overwrite order
