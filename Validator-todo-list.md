@@ -1,3 +1,6 @@
+Admin:
+* Add scope list from blackninja to wiki
+
 Errors:
 * Undefined but used variables
 * Events: is_triggered_only + mean_time_to_happen
