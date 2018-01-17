@@ -17,6 +17,7 @@ Warnings:
 * Effects/Triggers: The same named event_target is used in two places
 * Event: is_triggered_only = yes and never called
 * Event: Dead code detection, events that are never called
+* Event: This trigger should be a pretrigger
 
 Info:
 * Unused but defined variables
