@@ -21,6 +21,7 @@ Warnings:
 
 Info:
 * Unused but defined variables
+* Unncessary scopes (E.g. save_event_target_as inside a prev)
 
 Performance improvements:
 * never use any_planet or every_planet if you are not in system scope
