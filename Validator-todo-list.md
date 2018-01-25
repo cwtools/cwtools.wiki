@@ -41,3 +41,6 @@ Blue sky ideas:
 * Add better effect/trigger scope calculation for *recursive* effects/triggers
 * Generate list of all scopes used in each scope (to update wiki)
 * Deal with file overwrite order
+
+Notes:
+* regarding armies - you might want to add a check that makes sure whatever new army types have been made are also defined under /country_types - the AI will not build new armies if they are not defined there, this is also true of new ships and the like. ALSO - the name list- these need to specify the new armies/ships to function.
