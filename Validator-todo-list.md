@@ -45,3 +45,5 @@ Blue sky ideas:
 
 Notes:
 * regarding armies - you might want to add a check that makes sure whatever new army types have been made are also defined under /country_types - the AI will not build new armies if they are not defined there, this is also true of new ships and the like. ALSO - the name list- these need to specify the new armies/ships to function.
+* Locs: 00_map_modes.txt
+* Exnihil: copy all ai_weights from ai mod to gratak
