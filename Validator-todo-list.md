@@ -10,6 +10,7 @@ Errors:
 * Events: event_target is not defined but is used in effect/trigger
 * Parser: find multiple errors in same file
 
+
 Warnings:
 * Events: (title, desc, picture, location, show_sound, diplomatic, picture_event_data) + hide_window
 * Localisation: Key used but not defined (how do you know it's a key?)
@@ -47,3 +48,5 @@ Notes:
 * regarding armies - you might want to add a check that makes sure whatever new army types have been made are also defined under /country_types - the AI will not build new armies if they are not defined there, this is also true of new ships and the like. ALSO - the name list- these need to specify the new armies/ships to function.
 * Locs: 00_map_modes.txt
 * Exnihil: copy all ai_weights from ai mod to gratak
+* Something else you could check (a niche error bit one I've made several times) is that what comes after picture ( = x or in a = { with a trigger) leads somewhere, i.e. to a sprite name in the interface file. Vanilla helpfully tells you if you have no entry, but not if you have a typo in it or some such
+(And then it shows as blank obviously)
