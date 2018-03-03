@@ -50,3 +50,7 @@ Notes:
 * Exnihil: copy all ai_weights from ai mod to gratak
 * Something else you could check (a niche error bit one I've made several times) is that what comes after picture ( = x or in a = { with a trigger) leads somewhere, i.e. to a sprite name in the interface file. Vanilla helpfully tells you if you have no entry, but not if you have a typo in it or some such
 (And then it shows as blank obviously)
+* I've been screwing around with building tags
+It appears the game only loads 'em if they have white space above and below them. In this instance an empty line above the tags and another below them.
+* Also, once you do define them properly the game generates 2 modifiers for each tag, and these require localisation.
+Same for component tags
