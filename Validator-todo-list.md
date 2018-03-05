@@ -55,3 +55,9 @@ It appears the game only loads 'em if they have white space above and below them
 * Also, once you do define them properly the game generates 2 modifiers for each tag, and these require localisation.
 Same for component tags
 * Btw @Dayshine (cwtools) I can tell you that going from starbase to system scope produces errors
+* The one I said with a few variations + I used add_modifier in a limit statement (and then copied it 6 times) (it was in an option)(edited)
+I also referred to a non-existent scripted trigger in scripted_locs(edited)
+And I said "controller = root" instead of "controller = { is_same_value = root }"(edited)
+(In the main body of an event)
+And I also forgot to define an event target :stuck_out_tongue:
+...so a fairly impressive list :stuck_out_tongue:  But the event (or rather, the 5 events) was much more complex that I thought at first
