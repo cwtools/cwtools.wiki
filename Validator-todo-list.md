@@ -54,3 +54,4 @@ Notes:
 It appears the game only loads 'em if they have white space above and below them. In this instance an empty line above the tags and another below them.
 * Also, once you do define them properly the game generates 2 modifiers for each tag, and these require localisation.
 Same for component tags
+* Btw @Dayshine (cwtools) I can tell you that going from starbase to system scope produces errors
