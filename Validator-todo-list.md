@@ -9,6 +9,7 @@ Errors:
 * Events: Effects used in wrong scope
 * Events: event_target is not defined but is used in effect/trigger
 * Parser: find multiple errors in same file
+* LOcalisation: Don't raise an error for "[Root.GetName]", e.g. ignore single word or single set of brackets
 
 
 Warnings:
