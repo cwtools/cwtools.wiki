@@ -62,3 +62,4 @@ And I said "controller = root" instead of "controller = { is_same_value = root }
 (In the main body of an event)
 And I also forgot to define an event target :stuck_out_tongue:
 ...so a fairly impressive list :stuck_out_tongue:  But the event (or rather, the 5 events) was much more complex that I thought at first
+* Blackninja: It is not safe to use "Tile" when already in "Tile", "this" is ok, but rarely needed.
