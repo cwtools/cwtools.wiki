@@ -72,3 +72,4 @@ And I also forgot to define an event target :stuck_out_tongue:
 -in locs, does the command exist
 -also in locs, does the other localisation referenced to exist
 -in scripting, check "target/who/country = scope" is correct
+* add a warning for ROOT in a scopeless evvent
