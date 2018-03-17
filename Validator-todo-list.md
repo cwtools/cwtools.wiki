@@ -65,3 +65,4 @@ And I also forgot to define an event target :stuck_out_tongue:
 * Blackninja: It is not safe to use "Tile" when already in "Tile", "this" is ok, but rarely needed.
 * opening a file doesn't work
 * Localisation: Add triggered_effect key
+* Triggers: Detect always false blocks (eg has_authority is mutually exclusive)
