@@ -66,3 +66,9 @@ And I also forgot to define an event target :stuck_out_tongue:
 * opening a file doesn't work
 * Localisation: Add triggered_effect key
 * Triggers: Detect always false blocks (eg has_authority is mutually exclusive)
+
+-checking event targets (are they defined, is the scope right)
+-in localisations, does the scope/event target of the localisation commands exist
+-in locs, does the command exist
+-also in locs, does the other localisation referenced to exist
+-in scripting, check "target/who/country = scope" is correct
