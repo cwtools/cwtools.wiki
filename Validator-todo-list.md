@@ -74,3 +74,4 @@ And I also forgot to define an event target :stuck_out_tongue:
 -in scripting, check "target/who/country = scope" is correct
 * add a warning for ROOT in a scopeless evvent
 * Btw, for starbases, you can't add_modifier to a starbase in that scope (that's what I was testing, it works as a fleet or ship)
+* Add file-level error ignores (vim modeline?)
