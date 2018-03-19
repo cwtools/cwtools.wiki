@@ -78,3 +78,4 @@ And I also forgot to define an event target :stuck_out_tongue:
 * Add file-level autocomplete exclusion (folk to exclude internal scripted effects)
 * Scripted effect description from comments
 * @Dayshine (cwtools) count_tile requires a limit field (trigger docs omit this). Can you add a check for limit field for all such counts? E.g. count_pop, count_tile.
+* its not only for them - a lot of things can use modifier = { factor/add = x <triggers> } are you checking these? random-list
