@@ -79,3 +79,7 @@ And I also forgot to define an event target :stuck_out_tongue:
 * Scripted effect description from comments
 * @Dayshine (cwtools) count_tile requires a limit field (trigger docs omit this). Can you add a check for limit field for all such counts? E.g. count_pop, count_tile.
 * its not only for them - a lot of things can use modifier = { factor/add = x <triggers> } are you checking these? random-list
+* it would also be helpful, if you had a scripted effect that you invoked from different actions, that used FROM/PREV/PREVPREV/* and they had different values coming from different events
+to be notified, like "hey idiot, from this event that refers to a ship, and from this event that's a planet, wtf dude"
+* What about whenever your cursor is somewhere it highlights the relevant bit
+Like, if you're inside the PREV, then every_country is highlighted(edited)
