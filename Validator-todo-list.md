@@ -83,3 +83,8 @@ And I also forgot to define an event target :stuck_out_tongue:
 to be notified, like "hey idiot, from this event that refers to a ship, and from this event that's a planet, wtf dude"
 * What about whenever your cursor is somewhere it highlights the relevant bit
 Like, if you're inside the PREV, then every_country is highlighted(edited)
+* So, for each option, take all effects in option (+ after).
+Exclude custom_tooltip, hidden_tooltip, tooltip
+Check each effect against a list of bad tooltip effects (event calls, tile scope effect, every_ scope effect for now), and show "info" message for them
+Check max depth of scope changes, show message if it gets too deep
+Check number of effects, if really high, show message?(edited)
