@@ -88,3 +88,4 @@ Exclude custom_tooltip, hidden_tooltip, tooltip
 Check each effect against a list of bad tooltip effects (event calls, tile scope effect, every_ scope effect for now), and show "info" message for them
 Check max depth of scope changes, show message if it gets too deep
 Check number of effects, if really high, show message?(edited)
+* Thing that occured to me the other that might not occur to many - people should be warned if they use break = yes inside every_ scope
