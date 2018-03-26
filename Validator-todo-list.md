@@ -90,4 +90,4 @@ Check max depth of scope changes, show message if it gets too deep
 Check number of effects, if really high, show message?(edited)
 * Thing that occured to me the other that might not occur to many - people should be warned if they use break = yes inside every_ scope
 * Investigate using effects to generate custom_tooltips in trigger blocks
-* Building tag loc
+* Building tag loc and war goals loc
