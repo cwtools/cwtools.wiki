@@ -92,3 +92,5 @@ Check number of effects, if really high, show message?(edited)
 * Investigate using effects to generate custom_tooltips in trigger blocks
 * Building tag loc and war goals loc
 * seems the tool doesnt check if a tech being referenced in prerequisites or has_technology actually exists
+* Ok, so I should raise a warning if you every put more than one thing in a NOT
+Saying NOT should not be used with multiple children, please use NOR or NAND
