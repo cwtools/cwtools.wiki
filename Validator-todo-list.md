@@ -98,3 +98,4 @@ Saying NOT should not be used with multiple children, please use NOR or NAND
 * This is more for mod compilation makers, to find out if duplicate assets are in the same mod
 ie say two mods overwrite the same building?
 * Detect localisation keys in localisation strings without $$ (e.g. forgot to put $$ around key)
+* Check create_leader sets traits of same type as leader type
