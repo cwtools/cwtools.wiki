@@ -99,3 +99,4 @@ Saying NOT should not be used with multiple children, please use NOR or NAND
 ie say two mods overwrite the same building?
 * Detect localisation keys in localisation strings without $$ (e.g. forgot to put $$ around key)
 * Check create_leader sets traits of same type as leader type
+* [00:03:51][opinion_modifier.cpp:488]: Failed to find opinion modifier "opinion_status_quo_not_accepted" in database.
