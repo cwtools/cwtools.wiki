@@ -101,3 +101,4 @@ ie say two mods overwrite the same building?
 * Check create_leader sets traits of same type as leader type
 * [00:03:51][opinion_modifier.cpp:488]: Failed to find opinion modifier "opinion_status_quo_not_accepted" in database.
 * Check l_english at start of file
+* Check generated modifier loc
