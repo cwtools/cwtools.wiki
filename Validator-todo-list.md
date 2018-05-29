@@ -103,3 +103,4 @@ ie say two mods overwrite the same building?
 * Check l_english at start of file
 * Check generated modifier loc
 * the condition field on terraforming links, apparently works like allow - to the extent it displays the triggers in it. It thus requires custom_tooltip to be displayed correctly.
+* yup, you're not validating the key in categories for localisations.
