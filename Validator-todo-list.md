@@ -102,3 +102,4 @@ ie say two mods overwrite the same building?
 * [00:03:51][opinion_modifier.cpp:488]: Failed to find opinion modifier "opinion_status_quo_not_accepted" in database.
 * Check l_english at start of file
 * Check generated modifier loc
+* the condition field on terraforming links, apparently works like allow - to the extent it displays the triggers in it. It thus requires custom_tooltip to be displayed correctly.
