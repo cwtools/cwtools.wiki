@@ -105,3 +105,4 @@ ie say two mods overwrite the same building?
 * the condition field on terraforming links, apparently works like allow - to the extent it displays the triggers in it. It thus requires custom_tooltip to be displayed correctly.
 * yup, you're not validating the key in categories for localisations.
 * Dayshine you wouldn't be able to add an ability where its supposed to be NOR but is NOT instead to auto change them all?
+* Validate scripted log files
