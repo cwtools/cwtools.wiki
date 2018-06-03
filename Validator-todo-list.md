@@ -106,3 +106,4 @@ ie say two mods overwrite the same building?
 * yup, you're not validating the key in categories for localisations.
 * Dayshine you wouldn't be able to add an ability where its supposed to be NOR but is NOT instead to auto change them all?
 * Validate scripted log files
+* Check for duplicate events IDs (with letters: namespace.1 and namespace.1a are the same)
