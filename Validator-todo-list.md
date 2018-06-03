@@ -107,3 +107,4 @@ ie say two mods overwrite the same building?
 * Dayshine you wouldn't be able to add an ability where its supposed to be NOR but is NOT instead to auto change them all?
 * Validate scripted log files
 * Check for duplicate events IDs (with letters: namespace.1 and namespace.1a are the same)
+* If you want to write e.g. "add_opinion_modifier = { xxx }", it would be nice if it put in the obligatory stuff inside i.e. who = and modifier =
