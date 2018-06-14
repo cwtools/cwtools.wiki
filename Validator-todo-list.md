@@ -110,3 +110,4 @@ ie say two mods overwrite the same building?
 * If you want to write e.g. "add_opinion_modifier = { xxx }", it would be nice if it put in the obligatory stuff inside i.e. who = and modifier =
 * Error on duplicate triggers (identical left and right)
 * Update syntax highlighting to not call values string (this breaks completion in vscode)
+* Refresh cache config rules types
