@@ -112,3 +112,4 @@ ie say two mods overwrite the same building?
 * Update syntax highlighting to not call values string (this breaks completion in vscode)
 * Refresh cache config rules types
 * Detect added files for "filepath" validation
+* Detect unnecessary AND inside top level 
