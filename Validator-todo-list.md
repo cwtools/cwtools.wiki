@@ -113,3 +113,6 @@ ie say two mods overwrite the same building?
 * Refresh cache config rules types
 * Detect added files for "filepath" validation
 * Detect unnecessary AND inside top level 
+* it seems that in almost all instances if you do a check on orbit = { without exists = orbit first it will throw an error. I recommend you add a check for exists = first, this will certainly improve codes and prevent all sorts of unexplained bugs
+also - in the strategic_resources file. The prerequisite_for_visibility field requires an exists = this for checks on country scope not to throw errors. I have thoroughly tested this.
+except stuff like always = yes or always = no ofc
