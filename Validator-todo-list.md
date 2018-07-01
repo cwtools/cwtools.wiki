@@ -125,3 +125,5 @@ I have done this a few times, because in my diplomatic events I basically have t
 the problem is that it is easy to miss a from
 and then huge nonsense happens, like recently when I had the country establish a relation flag with itself
 anyway, I can't really think of a case when it would be desirable to do from when from is root, so a warning that this isn't good coding would be good
+* I have noticed that completion is not working in modifiers to random lists (it checks stuff, it's just that the completion suggestions are haywire)
+another thing  I have seen is that potentially missing event targets are flagged up, but when you click on it to investigate the error disappears
