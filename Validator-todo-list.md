@@ -119,3 +119,9 @@ except stuff like always = yes or always = no ofc
 * Warn about UI unfriendly triggers/effects being used in tooltip (this also applies to some common entity blocks)
 * Localisation_synced only error on missing "NAME_" (But there are exceptions!)
 * random_names validate the special localisation strings
+*the first is if I trigger an event from another event with a time delay and then refer to from in the second event, ideally I should check that from still exists in that case (esp. for country events)
+the second, which is actually very important for me, is a warning for if I refer to "from" and from is the same as root
+I have done this a few times, because in my diplomatic events I basically have the event on the one side and then do "from = { country_event ... }" so I am jumping between froms
+the problem is that it is easy to miss a from
+and then huge nonsense happens, like recently when I had the country establish a relation flag with itself
+anyway, I can't really think of a case when it would be desirable to do from when from is root, so a warning that this isn't good coding would be good
