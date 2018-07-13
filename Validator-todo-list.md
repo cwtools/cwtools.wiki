@@ -128,3 +128,4 @@ anyway, I can't really think of a case when it would be desirable to do from whe
 * I have noticed that completion is not working in modifiers to random lists (it checks stuff, it's just that the completion suggestions are haywire)
 another thing  I have seen is that potentially missing event targets are flagged up, but when you click on it to investigate the error disappears
 * Localisation check for “” ‘’ – and reject (special quotes and hyphen)
+* scrollbarType validate button names inside
