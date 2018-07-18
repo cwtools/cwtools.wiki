@@ -131,3 +131,4 @@ another thing  I have seen is that potentially missing event targets are flagged
 * scrollbarType validate button names inside
 * validate.mod files
 * config rule for matching shader keys
+* completion adds extra =
