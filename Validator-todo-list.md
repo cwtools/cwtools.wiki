@@ -130,3 +130,4 @@ another thing  I have seen is that potentially missing event targets are flagged
 * Localisation check for “” ‘’ – and reject (special quotes and hyphen)
 * scrollbarType validate button names inside
 * validate.mod files
+* config rule for matching shader keys
