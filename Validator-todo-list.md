@@ -133,3 +133,4 @@ another thing  I have seen is that potentially missing event targets are flagged
 * config rule for matching shader keys
 * completion adds extra =
 * completion for effects should be ` = yes`
+* cb loc
