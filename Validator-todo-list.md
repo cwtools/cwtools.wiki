@@ -134,3 +134,4 @@ another thing  I have seen is that potentially missing event targets are flagged
 * completion adds extra =
 * completion for effects should be ` = yes`
 * cb loc
+* on_game_start = x { doesn't error
