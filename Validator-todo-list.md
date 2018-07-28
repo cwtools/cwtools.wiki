@@ -135,3 +135,4 @@ another thing  I have seen is that potentially missing event targets are flagged
 * completion for effects should be ` = yes`
 * cb loc
 * on_game_start = x { doesn't error
+* may you also add warning if scripted effect/trigger/event never used
