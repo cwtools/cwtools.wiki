@@ -136,3 +136,5 @@ another thing  I have seen is that potentially missing event targets are flagged
 * cb loc
 * on_game_start = x { doesn't error
 * may you also add warning if scripted effect/trigger/event never used
+* i have another suggestion, if event target saved in thing 0, and you call it in thing 1, you need check if it still exists depends how event chain distributed in time
+if the next event have a year delay, it may also go wrong, if the fleet or country die
