@@ -144,3 +144,4 @@ every_country = {
                 is_country_type = awakened_fallen_empire
                 is_country_type = awakened_fallen_empire
             }
+* whats about warning if seted flag never used?
