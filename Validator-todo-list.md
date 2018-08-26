@@ -149,3 +149,4 @@ every_country = {
 * Can you add a notification for if you use modifier in an mtth event saying something like "MTTH events with modifiers are polled every day for each object in the specified scope (country, planet, pop etc). This may affect performance. Use with caution."
 * yeah each slot used once per section. Component slots unique named once each
 * Is it possible to warn user if they have trigger block in anomaly event?
+* Also probably "outcomes have more strict limits that category" but not entirely sure about rules and if it's really necessary
