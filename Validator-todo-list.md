@@ -150,3 +150,4 @@ every_country = {
 * yeah each slot used once per section. Component slots unique named once each
 * Is it possible to warn user if they have trigger block in anomaly event?
 * Also probably "outcomes have more strict limits that category" but not entirely sure about rules and if it's really necessary. If outcomes are max_once_global, but parent event is not, there's a risk of all outcomes being snatched between spawning and investigation
+*Think you can do a check for unused triggers, effects and events too?
