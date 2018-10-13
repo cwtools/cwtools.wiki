@@ -152,3 +152,4 @@ every_country = {
 * Also probably "outcomes have more strict limits that category" but not entirely sure about rules and if it's really necessary. If outcomes are max_once_global, but parent event is not, there's a risk of all outcomes being snatched between spawning and investigation
 *Think you can do a check for unused triggers, effects and events too?
 * Follow program flow for clear event target followed by used event target
+* Choose level of errors in user settings
