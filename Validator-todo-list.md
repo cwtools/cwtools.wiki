@@ -153,3 +153,8 @@ every_country = {
 *Think you can do a check for unused triggers, effects and events too?
 * Follow program flow for clear event target followed by used event target
 * Choose level of errors in user settings
+* Unexpected node exists in every_fleet_in_system
+[CW241] Unexpected node exists in every_fleet_in_system
+[CW103] unknown effect exists used.
+
+can you change error message to something like "used trigger in effect node"
