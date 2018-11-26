@@ -159,3 +159,4 @@ every_country = {
 
 can you change error message to something like "used trigger in effect node"
 * Autocomplete intelligently after dots
+* Completion for "hidden_effect"
