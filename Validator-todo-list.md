@@ -160,3 +160,6 @@ every_country = {
 can you change error message to something like "used trigger in effect node"
 * Autocomplete intelligently after dots
 * Completion for "hidden_effect"
+*every new pop category should have plural
+like pop_cat_hfe_pop_cat_brainworm_reservation_plural
+add warning pls
