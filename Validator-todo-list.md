@@ -163,3 +163,4 @@ can you change error message to something like "used trigger in effect node"
 *every new pop category should have plural
 like pop_cat_hfe_pop_cat_brainworm_reservation_plural
 add warning pls
+* So any trigger that isn't inside hidden or inside success/fail text for desc
