@@ -2,6 +2,15 @@ This page tries to explain a little about the design/architecture of CWTools.
 
 # CWTools
 The base library is split into a number of different namespaces, which form layers.
+These layers are roughly:
+* Common: Core types
+* Parser: PDSScript files parser and printer (parsetree)
+* Localisation: PDS games localisation parser
+* Process/Process: PDSScript semantic processing, editable structures (AST)
+* Process/Scopes: Abstraction/analysing of scope context and change
+* Validation: Validators that run over the AST
+* Game: A unified service that loads the entire game/mod and provides language features
+
 ## CWTools.Common
 This contains base types used through the library, and shouldn't really have any logic, just structures.
 ### Constants
