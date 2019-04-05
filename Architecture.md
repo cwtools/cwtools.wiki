@@ -17,7 +17,7 @@ This contains the main parser, its data types, and a number of other misc parser
 ### Types 
 This defines the raw parse tree type.
 ### SharedParsers, CKParser, Printer
-These contain the core PDSScript parser, with `CKParser.parseString` being the main way to call it. This parser supports all PDS games.
+These contain the core PDSScript parser, with `CKParser.parseString` being the main way to call it. This parser supports all PDS games. The printer provides a way to output the parse tree back to text.
 ### DocsParser, UtilityParser, SetupLogParser
 These are parsers for other PDS files such as `trigger_docs`.
 ### <game>Parser
@@ -31,3 +31,13 @@ This is the base implemention of the YAML localisation parser.
 ### <game>Parser
 For the yml games, this is a structure that finds, parses (using the yaml parser) and restructures the localisation files. It then returns `ILocalisationAPI`
 For CK2, this is a .CSV parser that also returns an `ILocalisationAPI`
+## CWTools.Process
+This namespace contains all the middleware processing for game script.
+### Process
+This defines the AST. It's a tree where `Child` is the main type for each element. This AST is mutable, and can be printed back to the parse tree using `ToRaw`.
+`BaseProcess` contains the logic that converts the parse tree to the AST.
+Some key notes:
+* Strings are interned using `StringResource.stringManager`
+* Positions are stored using the `range` type extracted from the FSharp Compiler (which interns paths and is very compact)
+### Scopes
+This contains the logic for handling Scope changes. `ScopeContext` is the state at any point in time, and `createChangeScope` returns a function that takes a key, the current scope and tries to change scope. The Results of this are `ScopeResult` and range from returning the new Scope (and context) to returning an error to returning that a variable was found.
