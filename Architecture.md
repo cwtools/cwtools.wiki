@@ -63,7 +63,7 @@ cwtools-vscode runs through this interface.
 ### Game
 This class coordinates a number of services to perform game analysis. Each game passes it slightly different functions, lists and types with game specific settings. When created (using `CreateGame`) it immediately loads and parses all game files. Validation is performed on demand, as are other language features.
 ### Todo managers
-## Validation
+## CWTools.Validation
 This is a bit of a mess.`Validation.fs` defines the basic error structure, `Rules.fs` defines the main analyzer. Other files are generally bespoke validators for other things.
 ### Rules
 This contains five things
