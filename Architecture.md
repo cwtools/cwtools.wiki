@@ -26,3 +26,8 @@ These contain a few misc functions that parse some config files but are aware of
 This contains the various parsers for localisation files
 ### LocalisationDomain
 This defines the core localisation types, crucially `ILocalisationAPI`, the standard interface for all localisation providers.
+### YAMLLocalisationParser
+This is the base implemention of the YAML localisation parser.
+### <game>Parser
+For the yml games, this is a structure that finds, parses (using the yaml parser) and restructures the localisation files. It then returns `ILocalisationAPI`
+For CK2, this is a .CSV parser that also returns an `ILocalisationAPI`
