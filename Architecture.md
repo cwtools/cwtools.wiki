@@ -72,4 +72,9 @@ This contains five things
 * `CompletionService`, the completion service. This takes the rules, an entity, and a position. It finds the rules applicable in that position and returns a list of completion items
 * At the top of the file are all the field functions. These have two forms, one which returns an error (for validation) and another than returns true/false (for traversing).
 * At the bottom of the file are some utility functions for things like finding all defined types and enums.
-
+### LocalisationString
+This validates localisation strings (e.g. check for matching $$, that referenced keys exist, etc)
+### STLLocalisationValidation.fs
+Confusingly, this contains the main localisation validation used for all games.
+### Compute
+These are the data items that are cached per file, and differ from game to game.
