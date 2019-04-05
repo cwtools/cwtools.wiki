@@ -41,3 +41,6 @@ Some key notes:
 * Positions are stored using the `range` type extracted from the FSharp Compiler (which interns paths and is very compact)
 ### Scopes
 This contains the logic for handling Scope changes. `ScopeContext` is the state at any point in time, and `createChangeScope` returns a function that takes a key, the current scope and tries to change scope. The Results of this are `ScopeResult` and range from returning the new Scope (and context) to returning an error to returning that a variable was found.
+There's also a version of this adapted for localisation scope changes
+### <game>Scopes
+These contain the default values for various sets of scope links/triggers/effects per game.
