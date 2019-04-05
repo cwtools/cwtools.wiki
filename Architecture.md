@@ -19,7 +19,7 @@ Some of the key types here are:
 * IScope
 * IModifier
 Which are the core game-specific data types.
-### <game>Constants
+### [game]Constants
 Contains the implementations of the interfaces above
 ## CWTools.Parser
 This contains the main parser, its data types, and a number of other misc parsers.
@@ -29,7 +29,7 @@ This defines the raw parse tree type.
 These contain the core PDSScript parser, with `CKParser.parseString` being the main way to call it. This parser supports all PDS games. The printer provides a way to output the parse tree back to text.
 ### DocsParser, UtilityParser, SetupLogParser
 These are parsers for other PDS files such as `trigger_docs`.
-### <game>Parser
+### [game]Parser
 These contain a few misc functions that parse some config files but are aware of their game's specific types
 ## CWTools.Localisation
 This contains the various parsers for localisation files
@@ -37,7 +37,7 @@ This contains the various parsers for localisation files
 This defines the core localisation types, crucially `ILocalisationAPI`, the standard interface for all localisation providers.
 ### YAMLLocalisationParser
 This is the base implemention of the YAML localisation parser.
-### <game>Parser
+### [game]Parser
 For the yml games, this is a structure that finds, parses (using the yaml parser) and restructures the localisation files. It then returns `ILocalisationAPI`
 For CK2, this is a .CSV parser that also returns an `ILocalisationAPI`
 ## CWTools.Process
@@ -51,5 +51,6 @@ Some key notes:
 ### Scopes
 This contains the logic for handling Scope changes. `ScopeContext` is the state at any point in time, and `createChangeScope` returns a function that takes a key, the current scope and tries to change scope. The Results of this are `ScopeResult` and range from returning the new Scope (and context) to returning an error to returning that a variable was found.
 There's also a version of this adapted for localisation scope changes
-### <game>Scopes
+### [game]Scopes
 These contain the default values for various sets of scope links/triggers/effects per game.
+
