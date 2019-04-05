@@ -31,6 +31,8 @@ These contain the core PDSScript parser, with `CKParser.parseString` being the m
 These are parsers for other PDS files such as `trigger_docs`.
 ### [game]Parser
 These contain a few misc functions that parse some config files but are aware of their game's specific types
+### ConfigParser
+This defines and parses the `.cwt` config file format used by cwtools to provide intelligence language analysis.
 ## CWTools.Localisation
 This contains the various parsers for localisation files
 ### LocalisationDomain
@@ -53,4 +55,21 @@ This contains the logic for handling Scope changes. `ScopeContext` is the state 
 There's also a version of this adapted for localisation scope changes
 ### [game]Scopes
 These contain the default values for various sets of scope links/triggers/effects per game.
+## Game
+This contains the main language services, of type `Game`. A `Game` class uses a number of other services (usually named `Manager` to provide a number of language features. 
+### GameTypes
+This defines the main `IGame` interface, which consists of three tiers with more game specific knowledge.
+cwtools-vscode runs through this interface.
+### Game
+This class coordinates a number of services to perform game analysis. Each game passes it slightly different functions, lists and types with game specific settings. When created (using `CreateGame`) it immediately loads and parses all game files. Validation is performed on demand, as are other language features.
+### Todo managers
+## Validation
+This is a bit of a mess.`Validation.fs` defines the basic error structure, `Rules.fs` defines the main analyzer. Other files are generally bespoke validators for other things.
+### Rules
+This contains five things
+* `RuleApplicator`, the main rule based validator. This takes a set of rules (from .cwt files) and an entity, then uses them to traverse over the entity data structure and then returns all validation errors inside it.
+* `FoldRules`, the main analyzer. This uses the same rules and algorithm as the RuleApplicator, but instead of validating is used to collect data. This can range from finding all used variables to finding the scope context at the cursor
+* `CompletionService`, the completion service. This takes the rules, an entity, and a position. It finds the rules applicable in that position and returns a list of completion items
+* At the top of the file are all the field functions. These have two forms, one which returns an error (for validation) and another than returns true/false (for traversing).
+* At the bottom of the file are some utility functions for things like finding all defined types and enums.
 
