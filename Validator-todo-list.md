@@ -164,3 +164,5 @@ can you change error message to something like "used trigger in effect node"
 like pop_cat_hfe_pop_cat_brainworm_reservation_plural
 add warning pls
 * So any trigger that isn't inside hidden or inside success/fail text for desc
+* [GetDate_21510]
+The numbers represent the number of days in the future
