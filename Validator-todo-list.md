@@ -166,3 +166,5 @@ add warning pls
 * So any trigger that isn't inside hidden or inside success/fail text for desc
 * [GetDate_21510]
 The numbers represent the number of days in the future
+
+*Type extension setting
