@@ -167,4 +167,5 @@ add warning pls
 * [GetDate_21510]
 The numbers represent the number of days in the future
 
-*Type extension setting
+* Type extension setting
+* Multiple paths for complex enum
