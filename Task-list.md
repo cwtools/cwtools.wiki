@@ -10,3 +10,4 @@
 * [ ] Don't use a prefix search for vanilla exe
 * [ ] Warn when a file has wrong casing in extension
 * [ ] Somehow highlight which files didn't load
+* [ ] Add a debug command to dump defined enums/types/etc
