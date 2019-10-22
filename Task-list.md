@@ -7,3 +7,4 @@
 ### Misc
 * [ ] Fix event graph save to file
 * [ ] List all unused loc
+* [ ] Don't use a prefix search for vanilla exe
