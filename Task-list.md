@@ -12,3 +12,5 @@
 * [ ] Warn when a file has wrong casing in extension
 * [ ] Somehow highlight which files didn't load
 * [ ] Add a debug command to dump defined enums/types/etc
+### Validation
+* [ ] Check that `@` variables have been defined (and generally overhaul how they're checked instead of just OKing)
