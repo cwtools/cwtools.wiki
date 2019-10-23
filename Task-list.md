@@ -3,7 +3,7 @@
 * [ ] Completion for loc in script
 ### HOI4
 * [ ] Better handling of vars (two forms bad errors) 
-* [ ] Strict cardinality mode
+* [ ] ~Strict cardinality mode~ Support `## cardinality = ~1..2` which is only a warning if below the lower bound
 * [ ] Fix bug with using scripted variables in int_variable_field (changeScope returns NewScope which is rejected)
 ### Misc
 * [ ] Fix event graph save to file
