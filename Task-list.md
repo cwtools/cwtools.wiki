@@ -17,3 +17,4 @@
 * [ ] Extend event target flow validator to variables in hoi4
 ### CLI
 * [ ] Add param to control whether to use binary or xml cache files
+* [ ] Add severity to the csv
