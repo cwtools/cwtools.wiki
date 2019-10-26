@@ -15,4 +15,7 @@
 
 ### Usage
 1. Open VS Code, and open the `game` folder from "Open Folder"
-2. 
+2. Open a `.txt` file
+3. In the bottom right of the screen, click the "Plain text" label and swap the language to "paradox"
+4. Wait for the extension to load, you can see the progress in the bottom left (Loading projects..., Validating files...)
+5. Enjoy! If you see any problems with the rules, make sure the send the writers' feedback.
