@@ -1,6 +1,6 @@
 ### Initial setup
 1. Install [VS Code](https://code.visualstudio.com/), or make sure it's up to date
-2. Install the (CWTools extension](https://marketplace.visualstudio.com/items?itemName=tboby.cwtools-vscode).
+2. Install the [CWTools extension](https://marketplace.visualstudio.com/items?itemName=tboby.cwtools-vscode).
 3. Recommended: Enable auto-updating extensions from the menu in the Extension panel
 4. Clone the rules for the game (or download) them into specific folder (e.g. C:\Users\Thomas\Git\cwtools-custom-config)
 
