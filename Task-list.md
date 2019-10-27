@@ -6,6 +6,7 @@
 * [X] ~Strict cardinality mode~ Support `## cardinality = ~1..2` which is only a warning if below the lower bound
 * [X] Fix bug with using scripted variables in int_variable_field (changeScope returns NewScope which is rejected)
 * [ ] Add support for HOI4 hardcoded variables (`party_popularity@<party>`)
+* [ ] Add some sort of subtree scoped values, for indexers in `any_of` and similar. E.g. can only use values set in the same effect
 ### Misc
 * [ ] Fix event graph save to file
 * [ ] List all unused loc
