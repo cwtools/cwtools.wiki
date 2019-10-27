@@ -3,8 +3,9 @@
 * [ ] Completion for loc in script
 ### HOI4
 * [ ] Better handling of vars (two forms bad errors) 
-* [ ] ~Strict cardinality mode~ Support `## cardinality = ~1..2` which is only a warning if below the lower bound
-* [ ] Fix bug with using scripted variables in int_variable_field (changeScope returns NewScope which is rejected)
+* [X] ~Strict cardinality mode~ Support `## cardinality = ~1..2` which is only a warning if below the lower bound
+* [X] Fix bug with using scripted variables in int_variable_field (changeScope returns NewScope which is rejected)
+* [ ] Add support for HOI4 hardcoded variables (`party_popularity@<party>`)
 ### Misc
 * [ ] Fix event graph save to file
 * [ ] List all unused loc
