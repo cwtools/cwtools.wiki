@@ -8,6 +8,7 @@
 * [ ] Add support for HOI4 hardcoded variables (`party_popularity@<party>`)
 * [ ] Add some sort of subtree scoped values, for indexers in `any_of` and similar. E.g. can only use values set in the same effect
 * [ ] Add support for `?` default avlues
+* [ ] Add better handling of quotes (required/disallowed/allowed)
 ### Misc
 * [ ] Fix event graph save to file
 * [ ] List all unused loc
