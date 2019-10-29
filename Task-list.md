@@ -21,7 +21,7 @@
 * [ ] Extend event target flow validator to variables in hoi4
 ### Internals
 * [ ] Better large file cutoff for parser
-* [ ] Investigate expanding the position type to increase the max line number
+* [ ] Investigate expanding the position type to increase the max line number. Take 3 bits from the height mask?
 ### CLI
 * [ ] Add param to control whether to use binary or xml cache files
 * [ ] Add severity to the csv
