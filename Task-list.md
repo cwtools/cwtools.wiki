@@ -19,6 +19,7 @@
 ### Validation
 * [ ] Check that `@` variables have been defined (and generally overhaul how they're checked instead of just OKing)
 * [ ] Extend event target flow validator to variables in hoi4
+* [ ] Merge identical errors (but perhaps log?)
 ### Internals
 * [ ] Better large file cutoff for parser
 * [ ] Investigate expanding the position type to increase the max line number. Take 3 bits from the height mask?
