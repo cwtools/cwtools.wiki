@@ -9,6 +9,7 @@
 * [ ] Add some sort of subtree scoped values, for indexers in `any_of` and similar. E.g. can only use values set in the same effect
 * [ ] Add support for `?` default avlues
 * [ ] Add better handling of quotes (required/disallowed/allowed)
+* [ ] Add a subtree ignoring data type. e.g. ` text = ignoreall` -> `text = { blah = blah }` isn't validated
 ### Misc
 * [ ] Fix event graph save to file
 * [ ] List all unused loc
@@ -21,6 +22,7 @@
 * [ ] Bump missing values down to info level if they match a saved `@` prefix (e.g. blah@ROOT and blah_TAG)
 * [ ] Extend event target flow validator to variables in hoi4
 * [ ] Merge identical errors (but perhaps log?)
+* [ ] Replace the mixed key/key-value validator with one that errors if you have leafvalues and no leafvalue rules
 ### Internals
 * [ ] Better large file cutoff for parser
 * [ ] Investigate expanding the position type to increase the max line number. Take 3 bits from the height mask?
