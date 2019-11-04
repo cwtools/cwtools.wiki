@@ -30,3 +30,5 @@
 * [ ] Add param to control whether to use binary or xml cache files
 * [ ] Add severity to the csv
 * [ ] Add command that takes a file and formats it (or writes it formatted somewhere)
+### CWTools
+* [ ] Extensibility framework
