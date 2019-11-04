@@ -5,7 +5,8 @@
 * [ ] Better handling of vars (two forms bad errors) 
 * [X] ~Strict cardinality mode~ Support `## cardinality = ~1..2` which is only a warning if below the lower bound
 * [X] Fix bug with using scripted variables in int_variable_field (changeScope returns NewScope which is rejected)
-* [ ] Add support for HOI4 hardcoded variables (`party_popularity@<party>`)
+* [X] Add support for HOI4 hardcoded variables (`party_popularity@<party>`)
+* [ ] Extend support for HOI4 hardcoded variables (`party_popularity@enum[...]`)
 * [ ] Add some sort of subtree scoped values, for indexers in `any_of` and similar. E.g. can only use values set in the same effect
 * [ ] Add support for `?` default avlues
 * [ ] Add better handling of quotes (required/disallowed/allowed)
@@ -23,6 +24,7 @@
 * [ ] Extend event target flow validator to variables in hoi4
 * [ ] Merge identical errors (but perhaps log?)
 * [ ] Replace the mixed key/key-value validator with one that errors if you have leafvalues and no leafvalue rules
+* [ ] Add error on unused types (set in type)
 ### Internals
 * [ ] Better large file cutoff for parser
 * [ ] Investigate expanding the position type to increase the max line number. Take 3 bits from the height mask?
