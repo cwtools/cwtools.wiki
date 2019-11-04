@@ -18,6 +18,7 @@
 * [ ] Add a debug command to dump defined enums/types/etc
 ### Validation
 * [ ] Check that `@` variables have been defined (and generally overhaul how they're checked instead of just OKing)
+* [ ] Bump missing values down to info level if they match a saved `@` prefix (e.g. blah@ROOT and blah_TAG)
 * [ ] Extend event target flow validator to variables in hoi4
 * [ ] Merge identical errors (but perhaps log?)
 ### Internals
