@@ -27,7 +27,8 @@
 * [ ] Add error on unused types (set in type)
 ### Internals
 * [ ] Better large file cutoff for parser
-* [ ] Investigate expanding the position type to increase the max line number. Take 3 bits from the height mask?
+* [X] Investigate expanding the position type to increase the max line number. Take 3 bits from the height mask?
+* [ ] Upgrade libgit to remove libcurl requirement
 ### CLI
 * [ ] Add param to control whether to use binary or xml cache files
 * [ ] Add severity to the csv
