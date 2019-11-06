@@ -10,7 +10,7 @@
 * [ ] Add some sort of subtree scoped values, for indexers in `any_of` and similar. E.g. can only use values set in the same effect
 * [ ] Add support for `?` default avlues
 * [ ] Add better handling of quotes (required/disallowed/allowed)
-* [ ] Add a subtree ignoring data type. e.g. ` text = ignoreall` -> `text = { blah = blah }` isn't validated
+* [ ] Add a subtree ignoring data type. e.g. ` text = ignoreall` -> `text = { blah = blah }` isn't validated. This could also be used to handle nested types
 ### Misc
 * [ ] Fix event graph save to file
 * [ ] List all unused loc
