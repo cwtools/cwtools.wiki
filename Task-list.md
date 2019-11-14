@@ -21,6 +21,7 @@
 * [ ] Warn when a file has wrong casing in extension
 * [ ] Somehow highlight which files didn't load
 * [ ] Add a debug command to dump defined enums/types/etc
+* [ ] Drop quotes in scope ToString()
 ### Validation
 * [ ] Check that `@` variables have been defined (and generally overhaul how they're checked instead of just OKing)
 * [ ] Bump missing values down to info level if they match a saved `@` prefix (e.g. blah@ROOT and blah_TAG)
