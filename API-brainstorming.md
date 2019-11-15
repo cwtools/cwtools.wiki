@@ -40,5 +40,8 @@ This is just some notes on all the features in cwtools, to work out what could b
 ## Language features
 * Get scope stack (THIS, PREV, ROOT, etc) at a position in a file
 * Get information about a position in a file (e.g. type, if it's a reference to another type, if it's localisation)
-
+* Get the file location where a specific instance of a type is defined (e.g. find where tech_blah is defined)
+* Provide a list of all valid values for a specific point in a file (i.e. completion), with weighting
+* Find all references to something at a specific point in a file
+* Provide the data for a graph of connected types (e.g. all events that are within 2 steps of this event)
 
