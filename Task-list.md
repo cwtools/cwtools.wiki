@@ -14,6 +14,7 @@
 * [ ] Add hardcoded enums for each modifier categories
 * [ ] Add dynamic modifier syntax in modifiers block? Or in types
 * [ ] Check UTF-8 vs UTF-8 BOM encoding for different folders
+* [ ] Check for characters not in HOI4 font
 ### Misc
 * [ ] Fix event graph save to file
 * [ ] List all unused loc
