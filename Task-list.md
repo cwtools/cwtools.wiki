@@ -40,3 +40,5 @@
 * [ ] Add command that takes a file and formats it (or writes it formatted somewhere)
 ### CWTools
 * [ ] Extensibility framework
+### Stellaris
+* [ ] Chinese support
