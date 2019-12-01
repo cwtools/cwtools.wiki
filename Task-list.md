@@ -16,6 +16,7 @@
 * [ ] Check UTF-8 vs UTF-8 BOM encoding for different folders
 * [ ] Check for characters not in HOI4 font
 * [ ] Add unique type name validation
+* [ ] Check for even number of quotes in localisation
 ### Misc
 * [ ] Fix event graph save to file
 * [ ] List all unused loc
