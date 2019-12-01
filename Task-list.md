@@ -17,6 +17,7 @@
 * [ ] Check for characters not in HOI4 font
 * [ ] Add unique type name validation
 * [ ] Check for even number of quotes in localisation
+* [ ] Check for space between version number and desc in loc (verify this is actually required)
 ### Misc
 * [ ] Fix event graph save to file
 * [ ] List all unused loc
