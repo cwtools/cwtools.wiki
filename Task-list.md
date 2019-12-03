@@ -19,6 +19,7 @@
 * [ ] Check for even number of quotes in localisation
 * [ ] Check for space between version number and desc in loc (verify this is actually required)
 * [ ] Strip `?` from value_set[variable]
+* [ ] Drop one word loc errors (e.g. in line loc "blah") to info, and give unique code
 ### Misc
 * [ ] Fix event graph save to file
 * [ ] List all unused loc
