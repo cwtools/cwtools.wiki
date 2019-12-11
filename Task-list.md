@@ -9,7 +9,7 @@
 * [ ] Extend support for HOI4 hardcoded variables (`party_popularity@enum[...]`)
 * [ ] Add some sort of subtree scoped values, for indexers in `any_of` and similar. E.g. can only use values set in the same effect
 * [ ] Add support for `?` default avlues
-* [ ] Add better handling of quotes (required/disallowed/allowed)
+* [X] Add better handling of quotes (required/disallowed/allowed)
 * [X] Add a subtree ignoring data type. e.g. ` text = ignoreall` -> `text = { blah = blah }` isn't validated. This could also be used to handle nested types
 * [ ] Add hardcoded enums for each modifier categories
 * [ ] Add dynamic modifier syntax in modifiers block? Or in types
@@ -18,8 +18,9 @@
 * [ ] Add unique type name validation
 * [ ] Check for even number of quotes in localisation
 * [ ] Check for space between version number and desc in loc (verify this is actually required)
-* [ ] Strip `?` from value_set[variable]
-* [ ] Drop one word loc errors (e.g. in line loc "blah") to info, and give unique code
+* [X] Strip `?` from value_set[variable]
+* [X] Drop one word loc errors (e.g. in line loc "blah") to info, and give unique code
+* [ ] Date can be YYYY.MM.DD.HH
 ### Misc
 * [ ] Fix event graph save to file
 * [ ] List all unused loc
