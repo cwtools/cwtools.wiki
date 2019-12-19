@@ -20,7 +20,8 @@
 * [ ] Check for space between version number and desc in loc (verify this is actually required)
 * [X] Strip `?` from value_set[variable]
 * [X] Drop one word loc errors (e.g. in line loc "blah") to info, and give unique code
-* [ ] Date can be YYYY.MM.DD.HH
+* [X] Date can be YYYY.MM.DD.HH
+* [ ] Scan for unused portaits/events/etc
 ### Misc
 * [ ] Fix event graph save to file
 * [ ] List all unused loc
@@ -29,6 +30,7 @@
 * [ ] Somehow highlight which files didn't load
 * [ ] Add a debug command to dump defined enums/types/etc
 * [ ] Drop quotes in scope ToString()
+* [ ] Formatting: support inline comments
 ### Validation
 * [ ] Check that `@` variables have been defined (and generally overhaul how they're checked instead of just OKing)
 * [ ] Bump missing values down to info level if they match a saved `@` prefix (e.g. blah@ROOT and blah_TAG)
@@ -36,6 +38,7 @@
 * [ ] Merge identical errors (but perhaps log?)
 * [ ] Replace the mixed key/key-value validator with one that errors if you have leafvalues and no leafvalue rules
 * [ ] Add error on unused types (set in type)
+* [ ] Shared cardinality for several rules
 ### Internals
 * [ ] Better large file cutoff for parser
 * [X] Investigate expanding the position type to increase the max line number. Take 3 bits from the height mask?
