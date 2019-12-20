@@ -22,6 +22,7 @@
 * [X] Drop one word loc errors (e.g. in line loc "blah") to info, and give unique code
 * [X] Date can be YYYY.MM.DD.HH
 * [ ] Scan for unused portaits/events/etc
+* [ ] Support localisation links/arrays
 ### Misc
 * [ ] Fix event graph save to file
 * [ ] List all unused loc
@@ -31,6 +32,7 @@
 * [ ] Add a debug command to dump defined enums/types/etc
 * [ ] Drop quotes in scope ToString()
 * [ ] Formatting: support inline comments
+* [ ] Rework localisation links to be defined in config
 ### Validation
 * [ ] Check that `@` variables have been defined (and generally overhaul how they're checked instead of just OKing)
 * [ ] Bump missing values down to info level if they match a saved `@` prefix (e.g. blah@ROOT and blah_TAG)
