@@ -23,7 +23,7 @@
 * [X] Date can be YYYY.MM.DD.HH
 * [ ] Scan for unused portaits/events/etc
 * [ ] Support localisation links/arrays
-* [ ] Add "exclusive" subtypes, which either don't match if anything else matches, or prevent any other subtype matching if they match
+* [ ] Add "exclusive" subtypes, which either don't match if anything else matches, or prevent any other subtype matching if they match `## only_if_not = { subtype_one }`
 ### Misc
 * [ ] Fix event graph save to file
 * [ ] List all unused loc
