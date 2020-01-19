@@ -28,3 +28,13 @@ The services it contains:
 3. Applies `scriptFolders` to find all files in the correct subfolders for this game
 4. Finds all files in those folders, classifies them by extension into one of a. `EntityResourceInput` (script file), b. `FileResourceInput` (name only), c. `FileWithContentResourceInput` (name + contents, e.g. csv and yml)
 5. Normalises the path for all files into one relative to mod/game root.
+
+### ResourceManager
+
+`ResourceManager` is responsible for parsing script files as well as handling load order. Roughly, it:
+1. Takes a series of files as `ResourceInput`s
+2. Parses and "Process"es them if they're `EntityResourceInput`s
+3. Unpacks them if they're `CachedResourceInput` (embedded/cached files)
+4. Populates `fileMap` with all the loaded files
+5. Populates `entityMap` with all the parsed script files, and sets up the lazy `ComputedData`
+6. Marks all entities as `Overwritten`, `Overwrote` or `No` depending on load order, which is used to set `validate` to false for overwritten files, and filter overwritten files from functions such as `allEntities`.
