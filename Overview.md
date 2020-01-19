@@ -77,4 +77,4 @@ This is the brain of `cwtools`. So far everything is just simple parsing and tai
 
 This is all in `CWTools.Rules` namespace, with `CWTools.Rules.RulesParser` loading the rules and defining types, enums, etc. The rules format is very similar to pdxscript itself in order to simplify usage for modders.
 
-`RulesManager` does a number of passes over the script files, finding all defined instances of types (such as `event`, `focus`, `decision`), 
+`RulesManager` does a number of passes over the script files, finding all defined instances of types (such as `event`, `focus`, `decision`), enums (structurally defined) and "values" (contextually defined). It uses/creates `RulesValidationService`, `InfoService` and `CompletionService` to do this, and those are also the end-products which are used to power validation, completion and other IDE features as defined by the LSP.
