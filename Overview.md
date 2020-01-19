@@ -49,7 +49,7 @@ Not too tricky, this manager uses `IResourceAPI` to get all localisation files a
 
 ### ValidationManager
 
-`ValidationManager`, unsurprisingly, manages all validation. 
+`ValidationManager`, unsurprisingly, manages all validation. It manages, caches, and updates the lists of errors as entities are changed.
 
 #### Validation errors
 
