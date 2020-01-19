@@ -18,4 +18,13 @@ _A lot of the various `xxxGame` factories is probably a bit redundant, but they'
 
 From `GameObject` downwards everything should be agnostic of specific games. The primary purpose of this class is to create and recreate services as necessary, as well as perform the initial all file load. `initialLoad()` takes all files in the working directory, plus any embedded files (usually from vanilla), then passes them to the resource manager to be parsed. It makes sure that they're correctly filtered to prevent validation of vanilla files. This is the `Loading project...` stage of `cwtools-vscode` and about half of the loadtime.
 
+The services it contains:
 
+### FileManager
+
+`FileManager` is responsible for initial discovery and classification of files. Roughly, it:
+1. Takes a series of workspace roots and normalises them
+2. Classifies them into one of a. Vanilla, b. Multiple mod directory (containing .mod files), c. Direct mod folder (most common)
+3. Applies `scriptFolders` to find all files in the correct subfolders for this game
+4. Finds all files in those folders, classifies them by extension into one of a. `EntityResourceInput` (script file), b. `FileResourceInput` (name only), c. `FileWithContentResourceInput` (name + contents, e.g. csv and yml)
+5. Normalises the path for all files into one relative to mod/game root.
