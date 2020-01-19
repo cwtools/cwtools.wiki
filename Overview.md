@@ -16,4 +16,6 @@ _A lot of the various `xxxGame` factories is probably a bit redundant, but they'
 
 ## `GameObject`, setting everything up
 
-From `GameObject` downwards everything should be agnostic of specific game.
+From `GameObject` downwards everything should be agnostic of specific games. The primary purpose of this class is to create and recreate services as necessary, as well as perform the initial all file load. `initialLoad()` takes all files in the working directory, plus any embedded files (usually from vanilla), then passes them to the resource manager to be parsed. It makes sure that they're correctly filtered to prevent validation of vanilla files. This is the `Loading project...` stage of `cwtools-vscode` and about half of the loadtime.
+
+
