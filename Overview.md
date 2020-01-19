@@ -3,10 +3,17 @@ This article attempts to explain the various usage of this library by `cwtools-v
 ## `Game`, the starting point
 
 `cwtools-vscode` interacts with `cwtools` through the `CWTools.Games.IGame` interface. This interface provides methods like:
-```    abstract ValidationErrors : unit -> CWError list
+```    
+    abstract ValidationErrors : unit -> CWError list
     abstract LocalisationErrors : bool * bool -> CWError list
     abstract Complete : pos -> string -> string -> CompletionResponse list
     abstract GoToType : pos -> string -> string -> range option
 ```
 
-To get hold of the interface, you use one of the game specific classes that implement it, such as `CWTools.Games.Stellaris.STLGame` and `CWTools.Games.Custom.CustomGame`. These factories all take the same setup settings `CWTools.Games.GameSetupSettings` and configure an internal instance of `CWTools.Games.GameObject` with the game specific customization.
+To get hold of the interface, you use one of the game specific classes that implement it, such as `CWTools.Games.Stellaris.STLGame` and `CWTools.Games.Custom.CustomGame`. These factories all take the same setup settings `CWTools.Games.GameSetupSettings` and configure an internal instance of `CWTools.Games.GameObject` with the game specific customization. The `GameObject` does all the heavy lifting, then returns various services that are used to fulfill the `IGame` interface either directly or through helpers in `CWTools.Games.LanguageFeatures`.
+
+_A lot of the various `xxxGame` factories is probably a bit redundant, but they're all subtly different._
+
+## `GameObject`, setting everything up
+
+From `GameObject` downwards everything should be agnostic of specific game.
