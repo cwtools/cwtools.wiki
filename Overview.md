@@ -75,6 +75,6 @@ There are four main types of validation in `cwtools`:
 
 This is the brain of `cwtools`. So far everything is just simple parsing and tailored validation function. `RulesManager` takes a number of crowd-sourced configuration files such as https://github.com/cwtools/cwtools-hoi4-config/blob/master/Config/events.cwt and uses them as a schema to understand, analyse, and validate the script files.
 
-This is all in `CWTools.Rules` namespace, with `CWTools.Rules.RulesParser` loading the rules and defining types, enums, etc. The rules format is very similar to pdxscript itself in order to simplify usage for modders.
+This is all in `CWTools.Rules` namespace, with `CWTools.Rules.RulesParser` loading the rules and defining types, enums, etc. The rules format is very similar to pdxscript itself in order to simplify usage for modders. The rules format is explained here: https://github.com/tboby/cwtools/wiki/.cwt-config-file-guidance
 
 `RulesManager` does a number of passes over the script files, finding all defined instances of types (such as `event`, `focus`, `decision`), enums (structurally defined) and "values" (contextually defined). It uses/creates `RulesValidationService`, `InfoService` and `CompletionService` to do this, and those are also the end-products which are used to power validation, completion and other IDE features as defined by the LSP.
