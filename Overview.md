@@ -47,3 +47,22 @@ It exposes the `IResourceAPI` which is used for other services to get hold of en
 
 Not too tricky, this manager uses `IResourceAPI` to get all localisation files and runs the given localisation parser to get all localisation for the required languages. It should correctly update its lists of localisation keys when individual loc files are updated, and also "processes" loc into forms more useful for validation and detailed analysis (as opposed to just getting the raw text).
 
+### ValidationManager
+
+`ValidationManager`, unsurprisingly, manages all validation. 
+
+#### Validation errors
+
+Errors (or more accurately, Diagnostics) in `cwtools` are represented by the `CWTools.Games.CWError` class which is almost always held in a `CWTools.Validation.ValidationResult` wrapper:
+```
+type ValidationResult =
+    | OK
+    | Invalid of Guid *  CWError list
+```
+So, all validators return either `OK` or a list of errors (and a unique Guid used for equality).
+
+Errors are usually created using `CWTools.Validation.ValidationCore.inv` which takes an `ErrorCodes` function and a location (a Node, Leaf, etc from the script data structure). They are easily merged using the operator `<&&>` which will simply concatenate the two lists. However, where possible, it's better to use the `<&&&>` operator to append a single error at a time, which improves performance. When applying a validation function to a collection, you can use `<&!&>`.
+
+
+
+
