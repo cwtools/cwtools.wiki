@@ -40,3 +40,10 @@ The services it contains:
 6. Marks all entities as `Overwritten`, `Overwrote` or `No` depending on load order, which is used to set `validate` to false for overwritten files, and filter overwritten files from functions such as `allEntities`.
 
 After initial load `UpdateFile` is generally used on demand as the user edits files to update and reparse.
+
+It exposes the `IResourceAPI` which is used for other services to get hold of entities/files.
+
+### LocalisationManager
+
+Not too tricky, this manager uses `IResourceAPI` to get all localisation files and runs the given localisation parser to get all localisation for the required languages. It should correctly update its lists of localisation keys when individual loc files are updated, and also "processes" loc into forms more useful for validation and detailed analysis (as opposed to just getting the raw text).
+
