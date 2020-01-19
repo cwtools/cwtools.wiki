@@ -63,6 +63,12 @@ So, all validators return either `OK` or a list of errors (and a unique Guid use
 
 Errors are usually created using `CWTools.Validation.ValidationCore.inv` which takes an `ErrorCodes` function and a location (a Node, Leaf, etc from the script data structure). They are easily merged using the operator `<&&>` which will simply concatenate the two lists. However, where possible, it's better to use the `<&&&>` operator to append a single error at a time, which improves performance. When applying a validation function to a collection, you can use `<&!&>`.
 
+#### Validator
 
+There are four main types of validation in `cwtools`:
+1. `FileValidator`, `StructureValidator` and `LookupValidator` are all self-contained validators that are given all changed entities as well as some context and can do whatever validation they want on them. This can result in a fair amount of redundant processing if they're too lazy. These are mainly used for fairly specific, complication, validators.
+2. `LocalisationValidator` as above, but returning specifically localisation errors
+3. `Rules` based validation. The bulk of validation is provided by the `RuleValidationService`, which derives rules from config files.
+4. Various custom validation. There are also a number of specific more custom validators scattered around, such as "global" localisation validators.
 
 
