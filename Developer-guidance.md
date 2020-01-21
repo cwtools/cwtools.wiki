@@ -17,3 +17,8 @@ Then to run tests either:
 - or `cd CWToolsTests`, `dotnet run`
 
 In general, all projects are built by simply running `dotnet build` and all executable projects run with `dotnet run`.
+
+## Projects
+- **CWTools**: The main library
+- **CWToolsTests**: The test suite
+- **CWToolsCLI**: A CLI frontend for the CWTools library, intended for use in continuous integration
