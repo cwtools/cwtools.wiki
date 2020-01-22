@@ -7,7 +7,7 @@
 * [X] Fix bug with using scripted variables in int_variable_field (changeScope returns NewScope which is rejected)
 * [X] Add support for HOI4 hardcoded variables (`party_popularity@<party>`)
 * [ ] Extend support for HOI4 hardcoded variables (`party_popularity@enum[...]`)
-* [ ] Add some sort of subtree scoped values, for indexers in `any_of` and similar. E.g. can only use values set in the same effect
+* [ ] Add some sort of subtree scoped values, for temp variables indexers in `any_of` and similar. E.g. can only use values set in the same effect
 * [ ] Add support for `?` default avlues
 * [X] Add better handling of quotes (required/disallowed/allowed)
 * [X] Add a subtree ignoring data type. e.g. ` text = ignoreall` -> `text = { blah = blah }` isn't validated. This could also be used to handle nested types
