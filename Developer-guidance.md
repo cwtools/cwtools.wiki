@@ -22,3 +22,6 @@ In general, all projects are built by simply running `dotnet build` and all exec
 - **CWTools**: The main library
 - **CWToolsTests**: The test suite
 - **CWToolsCLI**: A CLI frontend for the CWTools library, intended for use in continuous integration
+- **CWToolsDocs**: A small application that generates HTML/Wiki docs from the rules. E.g. https://cwtools.github.io/cwtools-hoi4-config/
+-- **CWToolsScripts / Scripts**: A collection of small utilities for generating rules related content
+-- **CWToolsCSTests**: A (currently broken) test suite using a C# project.
