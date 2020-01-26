@@ -55,3 +55,8 @@ For others: It's just another programming language :)
 
 ### Build/Run cwtools
 See [Build and Run](https://github.com/tboby/cwtools/wiki/Build-and-Run) for getting set up
+
+### What next?
+The following articles go into more details on various aspects of cwtools:
+* [Overview](https://github.com/tboby/cwtools/wiki/Overview) of the main namespace.
+* [Validation config format guidance](https://github.com/tboby/cwtools/wiki/.cwt-config-file-guidance)
