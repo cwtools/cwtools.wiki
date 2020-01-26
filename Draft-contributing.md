@@ -4,8 +4,8 @@ My first recommendation is to try using the main consumer of the cwtools library
 
 - [Getting cwtools-vscode set up](#getting-cwtools-vscode-set-up)
 - [Try the features](#try-the-features)
-- [Learn F#](#5-learn-f-)
-- [Build and run](#build)
+- [Learn F#](#5-learn-f)
+- [Build and run](#buildrun-cwtools)
 
 ### Getting cwtools-vscode set up
 
