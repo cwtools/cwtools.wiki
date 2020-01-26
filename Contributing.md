@@ -60,3 +60,4 @@ See [Build and Run](https://github.com/tboby/cwtools/wiki/Build-and-Run) for get
 The following articles go into more details on various aspects of cwtools:
 * [Overview](https://github.com/tboby/cwtools/wiki/Overview) of the main namespace.
 * [Validation config format guidance](https://github.com/tboby/cwtools/wiki/.cwt-config-file-guidance)
+* [Testing](https://github.com/tboby/cwtools/wiki/Testing)
