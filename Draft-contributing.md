@@ -2,6 +2,10 @@ Thanks for considering contributing to cwtools! Depending on your familiarity wi
 
 My first recommendation is to try using the main consumer of the cwtools library, [VS Code's cwtools-vscode extension](https://github.com/tboby/cwtools-vscode).
 
+- [Getting cwtools-vscode set up](#getting-cwtools-vscode-set-up)
+- [Try the features](#try-the-features)
+- [Learn F#](#5-learn-f-)
+
 ### Getting cwtools-vscode set up
 
 1. Have you used the cwtools extension for VS Code?
