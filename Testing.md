@@ -48,3 +48,24 @@ For the above snippet from the rules, the relevant lines are:
 ``` 
 
 The test runner expects a single error per line marked with `#error`, and no errors anywhere else.
+
+## Completion tests
+
+There is also a limited setup for testing completion as demonstrated [here](https://github.com/tboby/cwtools/blob/master/CWToolsTests/testfiles/configtests/rulestests/IR/completion/events/test.txt).
+```
+        ## Test dot chain completion
+        #@? 18 simple_province
+        #@ 18 simple_character
+        simple_province.simple_character = {
+
+        }
+...
+    #@! 3 event
+    without_alias = {
+```
+
+where
+* `#@ 18 simple_character`: requires `simple_character` to be suggested at character 18 of the next line
+* `#@? 18 simple_province`: requires `simple_province` to be suggested with reduced priority at character 18
+* `#@! 3 event`: required `event` to **not** be suggested at character 3 of the next line
+
