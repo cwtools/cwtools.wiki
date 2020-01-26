@@ -5,6 +5,7 @@ My first recommendation is to try using the main consumer of the cwtools library
 - [Getting cwtools-vscode set up](#getting-cwtools-vscode-set-up)
 - [Try the features](#try-the-features)
 - [Learn F#](#5-learn-f-)
+- [Build and run](#build)
 
 ### Getting cwtools-vscode set up
 
@@ -52,3 +53,5 @@ For others: It's just another programming language :)
 * A lot deeper, but the closest to official standards for design: https://fsharp.org/specs/component-design-guidelines/
 * If you prefer a video: It's not enough itself but gives you an idea about similarities and differences between C# and F#. https://www.youtube.com/watch?v=KPa8Yw_Navk
 
+### Build/Run cwtools
+See [Build and Run](https://github.com/tboby/cwtools/wiki/Build-and-Run) for getting set up
