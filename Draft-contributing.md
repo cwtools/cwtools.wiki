@@ -21,3 +21,14 @@ Then place the mod in your user mod folder: `C:\Users\<your_username>\Documents\
     5. [Outline](https://microsoft.github.io/language-server-protocol/specifications/specification-current/#textDocument_documentSymbol): Open the explorer panel on the left and view the "Outline" section to see defined symbols in this document.
     6. [Actions](https://microsoft.github.io/language-server-protocol/specifications/specification-current/#textDocument_codeAction): Change the RHS value of a `title`, `description` or `name` field so that you get a `CW100` missing localisation error. Click in the error text and see the "lightbulb" appear. Select a "generate localisation .yml" option in that menu.
     
+5. Get familiar with F#
+If you're familiar with C#/.NET: F# is just another language that uses the same libraries and is completely compatible.
+If you're familiar with Haskell/ML/etc: F# is an impure and more pragmatic functional language (sometimes mutable state is really handy for performance).
+For others: It's just another programming language :)
+Resources:
+    1. An excellent resource for non-functional programmers: https://fsharpforfunandprofit.com/
+    2. A wikibook, it's pretty good for some small examples, but not complete: https://en.wikibooks.org/wiki/F_Sharp_Programming
+    3. The official docs are good: https://docs.microsoft.com/en-us/dotnet/fsharp/language-reference/
+    4. A lot deeper, but the closest to official standards for design: https://fsharp.org/specs/component-design-guidelines/
+    5. If you prefer a video: It's not enough itself but gives you an idea about similarities and differences between C# and F#. https://www.youtube.com/watch?v=KPa8Yw_Navk
+
