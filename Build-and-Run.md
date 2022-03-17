@@ -1,5 +1,5 @@
 ## Dependencies
-* [.NET Core SDK](https://dotnet.microsoft.com/download), currently version 3.
+* [.NET SDK](https://dotnet.microsoft.com/download), currently version 6.
 ## Recommended
 * [VS Code](https://code.visualstudio.com/Download)
 * [Ionide FSharp extension](https://marketplace.visualstudio.com/items?itemName=Ionide.Ionide-fsharp) for FSharp IDE support
