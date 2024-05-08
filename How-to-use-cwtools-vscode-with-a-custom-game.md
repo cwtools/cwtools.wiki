@@ -13,6 +13,16 @@
    3. Set `cwtools.rules_version` to `manual`, e.g. `"cwtools.rules_version": "manual"`
    4. Set `cwtools.trace.server` to "messages" (for easier debugging), e.g. `"cwtools.trace.server": "messages"`
 
+### Creating rules for a new game
+When writing a new rules repository from scratch:
+- Make sure to check the cwtools logs, found in "View, Output" then select "Paradox Language Server" in the dropdown.
+- Start by creating the special `folders.cwt` file to configure the list of folders that cwtools should scan
+- Start writing type definition files, using the "cwtools loaded files" and "outline" panels to easily see what files and types cwtools has detected
+- Use Ctrl-shift-p (command panel) "Reload config rules" after minor rules changes, and  "Reload window" after major changes
+- Note that effects, triggers, and modifiers have magic hooks, so copy some of the boilerplate from other game config
+- Once some basic types are set up, consider auto-generating links, triggers, effects, and modifiers, and setting up the other special config files https://github.com/cwtools/cwtools/wiki/.cwt-config-file-guidance#special-files
+
+
 ### Usage
 1. Open VS Code, and open the `game` folder from "Open Folder"
 2. Open a `.txt` file
